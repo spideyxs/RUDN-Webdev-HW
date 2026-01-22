@@ -1,0 +1,40 @@
+.catalog {
+  position: relative;
+  background-color: #ffffff;
+}
+
+.container {
+  max-width: 1924px;
+  margin: 0 auto;
+  padding: 0 300px;
+  box-sizing: border-box;
+}
+
+.section {
+  width: 100%;
+}
+
+.heading {
+  font-size: 48px;
+  font-weight: 500;
+  margin-bottom: 60px;
+  text-align: center;
+  color: #2e363e;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 70px;
+  }
+}
+
+@media (max-width: 460px) {
+  .container {
+    padding: 0 30px;
+  }
+
+  .heading {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+}
