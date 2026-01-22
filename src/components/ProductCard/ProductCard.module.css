@@ -1,0 +1,82 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.imageWrapper {
+  width: 100%;
+}
+
+.image {
+  margin: 0;
+  width: 100%;
+}
+
+.image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 44px;
+  gap: 24px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #2e363e;
+  width: 247px;
+  margin: 0;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.5;
+  width: 247px;
+  color: #5a5a5a;
+  margin: 0;
+  margin-bottom: 12px;
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.price {
+  font-size: 24px;
+  font-weight: 500;
+  color: #434b53;
+}
+
+.button {
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  width: 163px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background-color: #FED84C;
+  color: #2e363e;
+  border: none;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.button:hover {
+  background-color: #2e363e;
+  color: #ffffff;
+}
